@@ -1,3 +1,246 @@
-"Scherer":
+# Verified coauthor homepages and institutional profiles.
+# Keys match the lowercase surnames used by the bibliography template.
+
+"abbeel":
+  - firstname: ["Pieter"]
+    url: https://people.eecs.berkeley.edu/~pabbeel/
+
+"alama":
+  - firstname: ["Omar"]
+    url: https://oasisartisan.github.io/
+
+"bhattacharya":
+  - firstname: ["Avigyan"]
+    url: https://avigyanbh.github.io/
+
+"cadena":
+  - firstname: ["Cesar"]
+    url: https://mavt.ethz.ch/people/person-detail.cesar-cadena.html
+
+"carlone":
+  - firstname: ["Luca"]
+    url: https://lucacarlone.mit.edu/
+
+"chen":
+  - firstname: ["Yutian"]
+    url: https://www.yutianchen.blog/
+  - firstname: ["Xi"]
+    url: https://www.linkedin.com/in/peter-xi-chen
+
+"cheng":
+  - firstname: ["Zezhou"]
+    url: https://zezhoucheng.github.io/
+
+"cort":
+  - firstname: ["Carlton"]
+    url: https://theairlab.org/team/carl_cort/
+
+"dantu":
+  - firstname: ["Karthik"]
+    url: https://cse.buffalo.edu/faculty/kdantu/
+
+"fei":
+  - firstname: ["Xiang"]
+    url: https://edgarfx.github.io/
+
+"feng":
+  - firstname: ["Chen"]
+    url: https://engineering.nyu.edu/faculty/chen-feng
+
+"gao":
+  - firstname: ["Yuanjun"]
+    url: https://www.linkedin.com/in/yuanjun-gao/
+  - firstname: ["Dasong"]
+    url: https://theairlab.org/team/alumni/dasongg/
+
+"geng":
+  - firstname: ["Junyi"]
+    url: https://aerogjy.github.io/
+
+"he":
+  - firstname: ["Haoyang"]
+    url: https://purenothingness24.github.io/
+
+"higgins":
+  - firstname: ["Ian"]
+    url: https://theairlab.org/team/ian/
+
+"ho":
+  - firstname: ["Cherie"]
+    url: https://cherieho.com/
+
+"hu":
+  - firstname: ["Yaoyu"]
+    url: http://www.huyaoyu.com/
+  - firstname: ["Yafei"]
+    url: https://theairlab.org/team/alumni/yafeih/
+
+"huang":
+  - firstname: ["Daning"]
+    url: https://www.aero.psu.edu/department/directory-detail-g.aspx?q=dfh5340
+
+"hutter":
+  - firstname: ["Marco"]
+    url: https://rsl.ethz.ch/the-lab/people/person-detail.hutter.html
+
+"hwang":
+  - firstname: ["Hochul"]
+    url: https://hchlhwang.github.io/
+
+"jha":
+  - firstname: ["Shreyas"]
+    url: https://www.linkedin.com/in/shreyasjha/
+
+"jhamb":
+  - firstname: ["Bhuvan"]
+    url: https://www.linkedin.com/in/bhuvanjhamb/
+
+"johnson":
+  - firstname: ["Aaron M"]
+    url: https://www.andrew.cmu.edu/user/amj1/
+
+"karaev":
+  - firstname: ["Nikita"]
+    url: https://nikitakaraevv.github.io/
+
+"karhade":
+  - firstname: ["Jay"]
+    url: https://jaykarhade.github.io/
+
+"keetha":
+  - firstname: ["Nikhil", "Nikhil Varma"]
+    url: https://nik-v9.github.io/
+
+"keller":
+  - firstname: ["John"]
+    url: https://theairlab.org/team/johnk/
+
+"kim":
+  - firstname: ["Seungchan"]
+    url: https://seungchan-kim.github.io/
+
+"laptev":
+  - firstname: ["Ivan"]
+    url: https://www.di.ens.fr/~laptev/
+
+"li":
+  - firstname: ["Ruining"]
+    url: https://ruiningli.com/
+  - firstname: ["Bowen"]
+    url: https://theairlab.org/team/bowen_li/
+
+"liu":
+  - firstname: ["C. Karen", "Karen"]
+    url: https://profiles.stanford.edu/c-karen-liu
+  - firstname: ["Xinhao"]
+    url: https://gaaaavin.github.io/
+
+"lyu":
+  - firstname: ["Chenwei"]
+    url: https://www.linkedin.com/in/chenwei-lyu/
+
+"moon":
+  - firstname: ["Brady"]
+    url: https://theairlab.org/team/alumni/bradym/
+
+"nogueira":
+  - firstname: ["Lucas"]
+    url: https://theairlab.org/team/alumni/lucas_nogueira/
+
+"patel":
+  - firstname: ["Manthan"]
+    url: https://manthan99.github.io/
+
+"patrikar":
+  - firstname: ["Jay"]
+    url: https://www.jaypatrikar.me
+
+"ramanan":
+  - firstname: ["Deva"]
+    url: https://www.cs.cmu.edu/~deva/
+
+"reddy":
+  - firstname: ["Pranay"]
+    url: https://pranay-ar.github.io/
+
+"sarawata":
+  - firstname: ["Mansi"]
+    url: https://theairlab.org/team/alumni/mansi/
+
+"scherer":
   - firstname: ["Sebastian"]
     url: https://theairlab.org/team/sebastian/
+
+"sferrazza":
+  - firstname: ["Carmelo"]
+    url: https://sferrazza.cc/
+
+"shi":
+  - firstname: ["Guanya"]
+    url: https://www.gshi.me/
+  - firstname: ["Jingnan"]
+    url: https://jingnanshi.com/
+
+"singh":
+  - firstname: ["Damanpreet"]
+    url: https://www.linkedin.com/in/damanpreet-singh-289a46163/
+
+"sreenath":
+  - firstname: ["Koushil"]
+    url: https://hybrid-robotics.berkeley.edu/koushil/
+
+"tian":
+  - firstname: ["Yunsheng"]
+    url: https://www.yunshengtian.com/
+
+"vedaldi":
+  - firstname: ["Andrea"]
+    url: https://www.robots.ox.ac.uk/~vedaldi/
+
+"wang":
+  - firstname: ["Wenshan"]
+    url: http://www.wangwenshan.com/
+  - firstname: ["Chen"]
+    url: https://theairlab.org/team/alumni/chen/
+
+"wu":
+  - firstname: ["Jiajun"]
+    url: https://jiajunwu.com/
+
+"xie":
+  - firstname: ["Lihua"]
+    url: https://personal.ntu.edu.sg/elhxie/
+
+"xing":
+  - firstname: ["Eric"]
+    url: https://www.cs.cmu.edu/~epxing/
+
+"xu":
+  - firstname: ["Can"]
+    url: https://theairlab.org/team/alumni/canxu/
+
+"yang":
+  - firstname: ["Fan"]
+    url: https://scholar.google.com/citations?user=R3OeSRoAAAAJ&hl=en
+
+"yu":
+  - firstname: ["Huai"]
+    url: https://theairlab.org/team/alumni/huaiy/
+
+"zhang":
+  - firstname: ["Yuchen"]
+    url: https://infinity1096.github.io/
+  - firstname: ["Ji"]
+    url: https://frc.ri.cmu.edu/~zhangji/
+
+"zhao":
+  - firstname: ["Shibo"]
+    url: https://shibowing.github.io/
+
+"zhu":
+  - firstname: ["Honghao"]
+    url: https://adrienzhh.github.io/honghao/
+
+"zuo":
+  - firstname: ["Xingxing"]
+    url: https://xingxingzuo.github.io/

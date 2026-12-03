@@ -712,11 +712,17 @@ footer.sticky-bottom {
 
       .author {
         a {
-          border-bottom: 1px dashed var(--global-theme-color);
+          color: inherit;
+          font-weight: inherit;
+          border-bottom: none;
+          text-decoration: none;
 
-          &:hover {
-            border-bottom-style: solid;
-            text-decoration: none;
+          &:hover,
+          &:focus-visible {
+            color: inherit;
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 2px;
           }
         }
 

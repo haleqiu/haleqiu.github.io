@@ -1,0 +1,23 @@
+{%- assign author_is_self = false -%}
+{%- assign author_last_name = include.author.last | remove: '¶' | remove: '&' | remove: '*' | remove: '†' | remove: '^' -%}
+{%- if site.scholar.last_name contains author_last_name -%}
+  {%- if site.scholar.first_name contains include.author.first -%}
+    {%- assign author_is_self = true -%}
+  {%- endif -%}
+{%- endif -%}
+{%- assign coauthor_url = null -%}
+{%- assign clean_last_name = author_last_name | downcase | remove_accents -%}
+{%- for coauthor in site.data.coauthors[clean_last_name] -%}
+  {%- if coauthor.firstname contains include.author.first -%}
+    {%- assign coauthor_url = coauthor.url -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- capture author_name -%}{{ include.author.first }} {{ include.author.last }}{%- endcapture -%}
+{%- if author_is_self -%}
+  <b style="color: #0056b3">{{ author_name }}</b>
+{%- elsif coauthor_url -%}
+  <a href="{{ coauthor_url | escape }}" target="_blank" rel="external nofollow noopener">{{ author_name }}</a>
+{%- else -%}
+  {{- author_name -}}
+{%- endif -%}
